@@ -24,3 +24,10 @@ input[type=text], #output { background:#000; border:1px solid #1d6b36; border-ra
 button { background:transparent; color:var(--accent); border:1px solid var(--accent); border-radius:0; text-transform:uppercase; letter-spacing:.1em; font-family:inherit; }
 button:hover { background:var(--accent); color:#000; }
 .meter { border-radius:0; background:#000; border:1px solid #1d6b36; } .meter div { border-radius:0; }
+
+/* Responsive */
+button, input[type=text], input[type=password] { min-height:44px; font-size:16px; }
+input[type=range] { min-height:32px; width:100%; }
+input[type=checkbox] { width:22px; height:22px; }
+label { display:inline-flex; align-items:center; gap:6px; min-height:36px; }
+@media (max-width:480px) { body { padding:12px; } h1 { font-size:24px; } }
