@@ -1,0 +1,1 @@
+{ "name": "password-toolkit", "version": "1.0.0", "description": "Secure password generator and strength checker in vanilla JavaScript.", "scripts": { "test": "node tests/password.test.js" }, "license": "MIT" }
