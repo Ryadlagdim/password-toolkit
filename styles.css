@@ -13,3 +13,14 @@ button { padding:10px 16px; border:none; border-radius:10px; background:var(--ac
 .error { color:var(--danger); min-height:1.2em; margin:8px 0 0; }
 .slider { display:block; margin:16px 0 10px; color:var(--muted); } .slider input { width:100%; accent-color:var(--accent); }
 .checks { display:flex; gap:18px; flex-wrap:wrap; color:var(--muted); } .checks input { accent-color:var(--accent); }
+
+/* Theme: terminal */
+:root { --bg:#020a04; --card:#04120a; --text:#a7ffbf; --muted:#4fae6d; --accent:#39ff6a; --danger:#ff4d4d; }
+body { font-family:ui-monospace,Menlo,Consolas,monospace; background:repeating-linear-gradient(0deg, rgba(57,255,106,.04) 0 1px, transparent 1px 3px), var(--bg); }
+.card { border-radius:0; border:1px solid var(--accent); box-shadow:0 0 28px rgba(57,255,106,.25); }
+h1::before { content:'> '; color:var(--accent); } h1 { font-size:26px; text-shadow:0 0 10px rgba(57,255,106,.6); }
+h2 { text-transform:uppercase; letter-spacing:.14em; font-size:14px; color:var(--accent); }
+input[type=text], #output { background:#000; border:1px solid #1d6b36; border-radius:0; color:var(--accent); }
+button { background:transparent; color:var(--accent); border:1px solid var(--accent); border-radius:0; text-transform:uppercase; letter-spacing:.1em; font-family:inherit; }
+button:hover { background:var(--accent); color:#000; }
+.meter { border-radius:0; background:#000; border:1px solid #1d6b36; } .meter div { border-radius:0; }

@@ -1,5 +1,7 @@
 # Password Toolkit
 
+**Live demo:** [https://ryadlagdim.github.io/password-toolkit/](https://ryadlagdim.github.io/password-toolkit/)
+
 Generates strong passwords with the Web Crypto API and rates the strength of any password you type. Everything runs in your browser; nothing is sent anywhere.
 
 ## Screenshots
